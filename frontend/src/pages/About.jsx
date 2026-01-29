@@ -10,7 +10,7 @@ const About = () => {
       <section 
         className="relative py-32 overflow-hidden"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1706016899218-ebe36844f70e?q=80&w=2000)',
+          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_vit-trading-experts/artifacts/497gui91_image.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
