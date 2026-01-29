@@ -13,7 +13,7 @@ const Home = () => {
       <section 
         className="relative min-h-screen flex items-center justify-center overflow-hidden"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1700671562333-f71286a7c748?q=80&w=2000)',
+          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_vit-trading-experts/artifacts/497gui91_image.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
