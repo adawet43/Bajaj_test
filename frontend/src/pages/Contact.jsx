@@ -42,7 +42,7 @@ const Contact = () => {
       <section 
         className="relative py-32 overflow-hidden"
         style={{
-          backgroundImage: 'url(https://images.unsplash.com/photo-1561957618-891468b3f478?q=80&w=2000)',
+          backgroundImage: 'url(https://customer-assets.emergentagent.com/job_vit-trading-experts/artifacts/497gui91_image.png)',
           backgroundSize: 'cover',
           backgroundPosition: 'center',
           backgroundAttachment: 'fixed'
